@@ -1,0 +1,5 @@
+match_id,n_candidates,n_in_play,in_play_recall,between_points_recall,total_hit_recall,n_unmatched_candidate_proxy,unmatched_per_min
+5,827.0,439.0,99.5,60.8,85.0,230.0,1.2
+6,1123.0,597.0,99.2,68.9,86.9,249.0,1.19
+7,829.0,439.0,98.4,57.3,79.5,182.0,1.01
+Total,2779.0,1475.0,99.1,62.8,84.0,661.0,1.14

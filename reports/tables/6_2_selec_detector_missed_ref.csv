@@ -1,0 +1,13 @@
+phase,sublabel,n_ref,n_missed,missed_pct
+between_points,ball_catch_racket,374,290,77.5
+between_points,ball_retrieval,203,171,84.2
+between_points,ball_pass_after_point,386,64,16.6
+between_points,ball_rebounding,179,36,20.1
+in_play,lob,142,3,2.1
+in_play,forehand_volley,89,2,2.2
+in_play,other_hit,212,2,0.9
+in_play,serve,405,2,0.5
+in_play,backhand,112,1,0.9
+in_play,forehand,263,1,0.4
+in_play,backhand_volley,42,0,0.0
+in_play,smash,125,0,0.0

@@ -1,0 +1,5 @@
+match_id,reference_in_play_hits,detected_by_stage1,retained_as_hit_by_stage2,finally_predicted_in_play,lost_stage1,lost_stage2,lost_stage3,full_pipeline_recall,predicted_in_play_events,false_in_play_predictions,precision,false_in_play_per_min,missed_in_play_per_min
+5,439,437,429,388,2,8,41,88.4,397,9,97.7,0.047,0.266
+6,597,592,590,522,5,2,68,87.4,549,27,95.1,0.13,0.36
+7,439,432,429,410,7,3,19,93.4,445,35,92.1,0.195,0.161
+Total,1475,1461,1448,1320,14,13,128,89.5,1391,71,94.9,0.122,0.267
