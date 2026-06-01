@@ -1,0 +1,17 @@
+file=/mnt/shared/memoire/master-thesis-padel/data/raw/imu/S8.bin
+raw_words=3845549
+acc_words=1893193
+gyr_words=1893193
+timestamp_words=59163
+frames_merged=1893193
+timestamp_lsb_s=2.6178010471204188e-05
+total_duration_s=2378.880000
+total_duration_tc=00:39:38.880
+footer_fifo_overruns=0
+footer_ring_overflows=0
+footer_sd_write_failures=0
+footer_i2c_read_failures=0
+footer_total_fifo_words=3845549
+footer_payload_bytes_written=26918843
+footer_total_bytes_written=26918843
+footer_STATUS=OK

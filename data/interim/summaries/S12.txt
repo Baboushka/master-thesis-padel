@@ -1,0 +1,17 @@
+file=/mnt/shared/memoire/master-thesis/data/raw/imu/S12.bin
+raw_words=7179669
+acc_words=3534606
+gyr_words=3534606
+timestamp_words=110457
+frames_merged=3534606
+timestamp_lsb_s=2.6178010471204188e-05
+total_duration_s=4441.388482
+total_duration_tc=01:14:01.388
+footer_fifo_overruns=0
+footer_ring_overflows=0
+footer_sd_write_failures=0
+footer_i2c_read_failures=0
+footer_total_fifo_words=7179669
+footer_payload_bytes_written=50257683
+footer_total_bytes_written=50257683
+footer_STATUS=OK
